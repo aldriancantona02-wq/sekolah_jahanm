@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SD Negeri Harapan Bangsa</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f0f4f8;
+      margin: 0;
+      padding: 0;
+    }
+    header {
+      background-color: #007bff;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+    nav {
+      background-color: #0056b3;
+      padding: 10px;
+      text-align: center;
+    }
+    nav a {
+      color: white;
+      margin: 0 15px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    main {
+      padding: 20px;
+      text-align: center;
+    }
+    footer {
+      background-color: #007bff;
+      color: white;
+      text-align: center;
+      padding: 10px;
+      position: fixed;
+      width: 100%;
+      bottom: 0;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>SD Negeri Harapan Bangsa</h1>
+  <p>Mencerdaskan anak bangsa sejak 1980</p>
+</header>
+
+<nav>
+  <a href="#">Beranda</a>
+  <a href="#">Profil</a>
+  <a href="#">Guru</a>
+  <a href="#">Kontak</a>
+</nav>
+
+<main>
+  <h2>Selamat Datang di Website Resmi Sekolah</h2>
+  <p>Website ini menyediakan informasi tentang kegiatan belajar mengajar, guru, dan pengumuman penting dari sekolah.</p>
+</main>
+
+<footer>
+  &copy; 2025 SD Negeri Harapan Bangsa
+</footer>
+
+</body>
+</html>
